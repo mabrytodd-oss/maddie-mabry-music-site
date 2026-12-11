@@ -871,93 +871,6 @@ a:hover {
     color: var(--hunter-green-dark);
 }
 
-/* Responsive Design */
-@media (max-width: 1024px) {
-    .container {
-        padding: 0 30px;
-    }
-
-    .hero-title {
-        font-size: clamp(3rem, 10vw, 7rem);
-    }
-
-    .about-grid {
-        grid-template-columns: 1fr;
-        gap: 3rem;
-    }
-
-    .expect-cards {
-        grid-template-columns: 1fr;
-        max-width: 400px;
-        margin: 0 auto;
-    }
-
-    .music-player-container {
-        grid-template-columns: 1fr;
-    }
-
-    .footer-container {
-        grid-template-columns: 1fr;
-        gap: 3rem;
-    }
-
-    .footer-right {
-        padding-left: 0;
-    }
-}
-
-@media (max-width: 768px) {
-    .hero-title {
-        font-size: clamp(2.5rem, 10vw, 5rem);
-        align-self: center;
-        margin-left: 0;
-    }
-
-    .hero-signature {
-        width: 70vw;
-    }
-
-    .hero-bottom {
-        padding: 1.5rem 2rem;
-    }
-
-    .hero-tagline {
-        font-size: 1.2rem;
-    }
-
-    .section-title,
-    .expect-section .section-title,
-    .behind-guitar-section .section-title,
-    .new-music-section .section-title,
-    .shows-section .section-title {
-        font-size: 2rem;
-    }
-
-    .embedded-video {
-        width: 240px;
-    }
-
-    .footer-title {
-        font-size: 2rem;
-    }
-
-    .footer-subtitle {
-        font-size: 1.5rem;
-    }
-
-    .contact-content {
-        grid-template-columns: 1fr;
-        gap: 2rem;
-    }
-
-    .contact-title {
-        font-size: 2.5rem;
-    }
-
-    .contact-form-wrapper {
-        padding: 1.5rem;
-    }
- {
 .reels-section {
     padding: 4rem 0;
     background: var(--sage-green);
@@ -1041,9 +954,97 @@ a:hover {
     white-space: nowrap;
 }
 
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .container {
+        padding: 0 30px;
+    }
+
+    .hero-title {
+        font-size: clamp(3rem, 10vw, 7rem);
+    }
+
+    .about-grid {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+    }
+
+    .expect-cards {
+        grid-template-columns: 1fr;
+        max-width: 400px;
+        margin: 0 auto;
+    }
+
+    .music-player-container {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+    }
+
+    .footer-right {
+        padding-left: 0;
+    }
+}
+
 @media (max-width: 768px) {
-    .reels-section .section-title { font-size: 2rem; }
-    .reel-card { width: 240px; }
+    .hero-title {
+        font-size: clamp(2.5rem, 10vw, 5rem);
+        align-self: center;
+        margin-left: 0;
+    }
+
+    .hero-signature {
+        width: 70vw;
+    }
+
+    .hero-bottom {
+        padding: 1.5rem 2rem;
+    }
+
+    .hero-tagline {
+        font-size: 1.2rem;
+    }
+
+    .reels-section .section-title,
+    .section-title,
+    .expect-section .section-title,
+    .behind-guitar-section .section-title,
+    .new-music-section .section-title,
+    .shows-section .section-title {
+        font-size: 2rem;
+    }
+
+    .embedded-video {
+        width: 240px;
+    }
+
+    .reel-card {
+        width: 240px;
+    }
+
+    .footer-title {
+        font-size: 2rem;
+    }
+
+    .footer-subtitle {
+        font-size: 1.5rem;
+    }
+
+    .contact-content {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .contact-title {
+        font-size: 2.5rem;
+    }
+
+    .contact-form-wrapper {
+        padding: 1.5rem;
+    }
 }
 
 @media (max-width: 480px) {
