@@ -677,6 +677,29 @@ a:hover {
 
 .footer-right {
     padding-left: 2rem;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    column-gap: 2rem;
+    align-items: start;
+}
+
+.footer-right > *:not(.footer-logo) {
+    grid-column: 1;
+}
+
+.footer-logo {
+    grid-column: 2;
+    grid-row: 1 / span 5;
+    align-self: center;
+    justify-self: center;
+}
+
+.footer-logo img {
+    width: 180px;
+    max-width: 100%;
+    height: auto;
+    opacity: 0.9;
+}
 }
 
 .contact-info {
@@ -986,6 +1009,17 @@ a:hover {
 
     .footer-right {
         padding-left: 0;
+        display: block;
+    }
+
+    .footer-logo {
+        margin-top: 2.5rem;
+        text-align: center;
+    }
+
+    .footer-logo img {
+        margin: 0 auto;
+    }
     }
 }
 
